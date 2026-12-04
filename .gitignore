@@ -1,0 +1,10 @@
+# Losing candidates are local tournament material, not part of the entry: their game/
+# files are copies, and copied lines would count against the transcript gate.
+candidates/
+# Competition data placed in the workdir by the watch run, not entry source.
+requirements.json
+CANDIDATES-HERMES.md
+# Local main.ts outputs.
+out/
+out1/
+out2/
